@@ -1,5 +1,7 @@
 # Linux Commands
 
 1) Free operating system
-2) Most of the applications are free
-3) It is reliable and secure than others
+2) It is completely open-source
+3) It is more reliable and secure than others
+
+![Image can't be displayed]("C:\Users\Dell\Desktop\Picture1.png")
