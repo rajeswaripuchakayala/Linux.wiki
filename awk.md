@@ -65,3 +65,22 @@ Wood 54
 Giorgos 35
 Timmy 32
 
+To print the last field (the last column), you can also use $NF which represents the last field in a record:
+_awk '{print $NF}' information.txt _
+ID
+
+400
+600
+N/A
+300
+N/A
+
+### How to print specific lines of a column
+_awk '{print }' information.txt | head -1 _
+**output:** firstName
+
+_awk '{print }' information.txt | head -3 _
+**output:**
+firstName
+
+Thomas
