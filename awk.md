@@ -6,11 +6,11 @@ When using awk, you are able to select data – one or more pieces of individual
 For example, some of the operations you can do with awk are searching for a specific word or pattern in a piece of text given, or even select a certain line or a certain column in a file you provide.
 
 ### The Basic Syntax of the awk command
-awk '{action}' your_file_name.txt
+_awk '{action}' your_file_name.txt_
 
 ### How to create a sample file
 
-cat > information.txt
+_cat > information.txt_
 **firstName       lastName        age     city       ID**
 
 Thomas          Shelby          30      Rio        400
@@ -20,8 +20,8 @@ Giorgos         Georgiou        35      London     300
 Timmy           Turner          32      Berlin     N/A
 
 **To display the table we can use 2 formats**
-1) cat information.txt
-2) awk '{print}' information.txt'
+1) _cat information.txt_
+2) _awk '{print}' information.txt' (or) awk '{print }' information.txt_
 
 **The table looks like below**
 **firstName       lastName        age     city       ID**
@@ -31,3 +31,37 @@ Omega           Night           45      Ontario    600
 Wood            Tinker          54      Lisbon     N/A
 Giorgos         Georgiou        35      London     300
 Timmy           Turner          32      Berlin     N/A
+
+**If you would like each line to have a line-number count, you would use the NR built-in variable:**
+_awk '{print NR, }' information.txt_
+
+1 firstName       lastName        age     city       ID
+2 
+3 Thomas          Shelby          30      Rio        400
+4 Omega           Night           45      Ontario    600
+5 Wood            Tinker          54      Lisbon     N/A
+6 Giorgos         Georgiou        35      London     300
+7 Timmy           Turner          32      Berlin     N/A
+
+### How to print specific columns using awk
+
+To have the first column printed, we use the command
+_awk '{print }' information.txt_
+firstName
+
+Thomas
+Omega
+Wood
+Giorgos
+Timmy
+
+To have the first and third columns printed, we use the command
+_awk '{print , }' information.txt_
+firstName age
+
+Thomas 30
+Omega 45
+Wood 54
+Giorgos 35
+Timmy 32
+
