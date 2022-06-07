@@ -33,7 +33,7 @@ Giorgos         Georgiou        35      London     300
 Timmy           Turner          32      Berlin     N/A
 
 **If you would like each line to have a line-number count, you would use the NR built-in variable:**
-_awk '{print NR, }' information.txt_
+_awk '{print NR, $0 }' information.txt_
 
 1 firstName       lastName        age     city       ID
 2 
@@ -84,3 +84,38 @@ _awk '{print }' information.txt | head -3 _
 firstName
 
 Thomas
+
+### How to print out lines with a specific pattern in awk
+_awk '/^O/' information.txt_
+**output:**
+Omega           Night           45      Ontario    600
+
+_awk '/0$/' information.txt_
+**output:**
+Thomas          Shelby          30      Rio        400
+Omega           Night           45      Ontario    600
+Giorgos         Georgiou        35      London     300
+
+_awk '! /0$/' information.txt_
+**output:**
+firstName       lastName        age     city       ID
+
+Wood            Tinker          54      Lisbon     N/A
+Timmy           Turner          32      Berlin     N/A
+
+### How to use regular expressions in awk
+_awk '/io/ {print $0}' information.txt_
+**output:**
+Thomas          Shelby          30      Rio        400
+Omega           Night           45      Ontario    600
+Giorgos         Georgiou        35      London     300
+
+_awk '/io/ {print $0}' information.txt_
+**output:**
+Omega           Night           45      Ontario    600
+
+_awk '/N\/A/' information.txt_
+**output:**
+Wood            Tinker          54      Lisbon     N/A
+Timmy           Turner          32      Berlin     N/A
+
