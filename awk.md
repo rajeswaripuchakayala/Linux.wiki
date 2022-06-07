@@ -8,10 +8,23 @@ For example, some of the operations you can do with awk are searching for a spec
 ### The Basic Syntax of the awk command
 awk '{action}' your_file_name.txt
 
-How to create a sample file
+### How to create a sample file
 
 cat > information.txt
-firstName       lastName        age     city       ID
+**firstName       lastName        age     city       ID**
+
+Thomas          Shelby          30      Rio        400
+Omega           Night           45      Ontario    600
+Wood            Tinker          54      Lisbon     N/A
+Giorgos         Georgiou        35      London     300
+Timmy           Turner          32      Berlin     N/A
+
+**To display the table we can use 2 formats**
+1) cat information.txt
+2) awk '{print}' information.txt'
+
+**The table looks like below**
+**firstName       lastName        age     city       ID**
 
 Thomas          Shelby          30      Rio        400
 Omega           Night           45      Ontario    600
