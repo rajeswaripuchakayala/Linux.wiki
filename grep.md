@@ -73,7 +73,7 @@ Kolkata <br>
 
 ## -l  --> Display the file names that matches the pattern (we can just display the files that contains the given string/pattern) <br>
 
-grep "Delhi" cities cities1
+grep "Delhi" cities cities1 <br>
 cities:Delhi
 cities:Delhi
 cities:Delhi
